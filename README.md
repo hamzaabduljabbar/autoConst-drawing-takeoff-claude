@@ -67,6 +67,10 @@ py scripts/takeoff.py query sql "SELECT ..."      # any read-only SQL
 
 ## Example output
 
+<p align="center">
+  <img src="example/terminal-output.svg" alt="Terminal output showing object counts, footing attributes, and sanity checks" width="720">
+</p>
+
 Real output from an 89-page architectural set (`example/`), and from a structural footing schedule:
 
 ```
